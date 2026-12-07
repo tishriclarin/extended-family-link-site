@@ -3,9 +3,10 @@
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f3f7f4;color:#152d28;font:1rem/1.6 system-ui,sans-serif}header,main,footer{width:min(68rem,calc(100% - 3rem));margin:auto}header{padding:1.5rem 0;font-weight:750}a{color:inherit}main{padding-bottom:3rem}.hero{background:#153b33;color:#fff;border-radius:1.5rem;padding:clamp(2rem,7vw,5rem)}h1{font-size:clamp(2.5rem,8vw,5.5rem);line-height:1.05;letter-spacing:-.055em;margin:.5rem 0 1rem}.hero p{max-width:38rem;font-size:1.15rem}.status{color:#b3e3c7;font-weight:700}h2{margin-top:2.5rem}.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:1rem}.features article{padding:1.4rem;background:#fff;border:1px solid #d7e4dc;border-radius:1rem}.features h3{margin:0}.features p{margin:.5rem 0 0}footer{padding:1.5rem 0;border-top:1px solid #cddbd2}
 .mockups{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,26rem),1fr));gap:1rem}.mockups figure{margin:0;padding:1rem;background:#fff;border:1px solid #d7e4dc;border-radius:1rem}.mockups a{display:block;background:#f4f5fb;border-radius:.5rem}.mockups img{display:block;width:100%;height:clamp(13rem,32vw,19rem);object-fit:contain;border-radius:.5rem}.mockups figcaption{margin-top:.6rem;font-weight:650}
+.as-of{color:#3f6257}.roadmap{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:1rem}.roadmap li{padding:1.2rem;background:white;border:1px solid #d7e4dc;border-top:4px solid #9cb1a7;border-radius:.75rem}.roadmap li:first-child{border-top-color:#287251}.roadmap strong,.roadmap span{display:block}.roadmap span{color:#3f6257;font-size:.9rem}.roadmap .stage-current{color:#246344;font-weight:700}.roadmap p{margin:.6rem 0 0}.features ul{padding-left:1.2rem;margin-bottom:0}.features li+li{margin-top:.5rem}.hero nav{display:flex;flex-wrap:wrap;gap:.5rem 1.3rem}
 </style></head>
 <body><header><a href="https://www.visualsec.solutions/">VSS-IT</a></header><main>
-<section class="hero"><span class="status">In development</span><h1>Extended Family Link</h1><p>Keep in touch with your household and invite trusted relatives to help when someone needs support.</p><a href="#mockups">View UI mockups</a></section>
+<section class="hero"><span class="status">In development</span><h1>Extended Family Link</h1><p>Keep in touch with your household and invite trusted relatives to help when someone needs support.</p><nav aria-label="On this page"><a href="#mockups">View UI mockups</a><a href="#project-status">View project status</a></nav></section>
 <section><h2>Planned features</h2><div class="features">
 <article><h3>Family Talk</h3><p>Use push-to-talk, hands-free voice, and reminders. Voice conversations stay within the household by default, and extended relatives can opt in to shared reminders.</p></article>
 <article><h3>Family map and check-ins</h3><p>Share location with approved family members and see the last reported position when a device is offline.</p></article>
@@ -21,6 +22,29 @@
 <figure><a href="assets/parent-dashboard.webp" aria-label="Open full-size mockup: Parent dashboard, trip overview and Family Link controls"><img src="assets/parent-dashboard.webp" alt="Parent dashboard, trip overview and Family Link controls" loading="lazy" decoding="async"></a><figcaption>Parent dashboard, trip overview and Family Link controls</figcaption></figure>
 <figure><a href="assets/policies.webp" aria-label="Open full-size mockup: Device policies with applied and pending versions"><img src="assets/policies.webp" alt="Device policies with applied and pending versions" loading="lazy" decoding="async"></a><figcaption>Device policies with applied and pending versions</figcaption></figure>
 <figure><a href="assets/reminders.webp" aria-label="Open full-size mockup: Family Talk reminder creation and escalation"><img src="assets/reminders.webp" alt="Family Talk reminder creation and escalation" loading="lazy" decoding="async"></a><figcaption>Family Talk reminder creation and escalation</figcaption></figure>
+</div></section>
+<section id="project-status" aria-labelledby="status-heading">
+<h2 id="status-heading">Project status</h2>
+<p><strong>Application readiness: Android pilot.</strong> The pilot implements a device-hardening checklist and optional local SIM and signal sampling. It has passed CI lint and packaging. Physical-device validation and a signed Google Play internal test release are pending.</p>
+<p class="as-of">Status as of <time datetime="2026-12-07">7 December 2026</time>.</p>
+<h3>Release roadmap</h3>
+<ol class="roadmap">
+<li><strong>Basic</strong><span class="stage-current">Pilot built · release gate open</span><p>Finish local telemetry controls, validate supported phones, and confirm installation from Google Play internal testing.</p></li>
+<li><strong>Advanced</strong><span>Planned · depends on Basic</span><p>Verify enrolled devices, protected sync, and reliable delivery of authorized alerts and commands.</p></li>
+<li><strong>Paranoid</strong><span>Feasibility and validation · depends on Advanced</span><p>Validate emergency reconnect and managed-device protections per supported device, firmware, and carrier before release.</p></li>
+</ol>
+<h3>Testing and review</h3>
+<div class="features">
+<article><h3>AI-assisted and automated testing</h3><ul>
+<li><strong>Passed in CI</strong> · Android lint, debug APK packaging, and unsigned release bundle packaging for the pilot.</li>
+<li><strong>Planned</strong> · Functional, integration, and reliability checks for enrollment, permissions, offline recovery, and alert delivery.</li>
+<li><strong>AI execution evidence pending</strong> · The test plan defines these checks. Recorded AI test results are pending.</li>
+</ul></article>
+<article><h3>Human testing and release review</h3><ul>
+<li><strong>Pending</strong> · Hands-on validation on Galaxy S25, a current Galaxy running stable One UI, and a current Pixel.</li>
+<li><strong>Pending</strong> · Sign the release bundle and confirm installation and launch through Google Play internal testing.</li>
+<li><strong>Required before release</strong> · Independent human review of security-critical changes and product owner approval.</li>
+</ul></article>
 </div></section>
 <section><h2>Privacy and availability</h2><p>Family roles and permissions control who receives location, device, and wearable information. Features depend on the device, operating system, permissions, and connectivity.</p></section>
 </main><footer>Extended Family Link by VSS-IT</footer></body></html>
